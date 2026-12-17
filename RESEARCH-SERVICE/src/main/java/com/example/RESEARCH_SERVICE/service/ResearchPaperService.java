@@ -288,10 +288,10 @@ public class ResearchPaperService {
         return mapper.toResponse(saved);
     }
 
-//    @Cacheable(
-//            cacheNames = CacheNames.RESEARCH_PAPER,
-//            key = CacheKeys.PAPER_ID
-//    )
+    @Cacheable(
+            cacheNames = CacheNames.RESEARCH_PAPER,
+            key = CacheKeys.PAPER_ID
+    )
     @Transactional(readOnly = true)
     public ResearchPaperResponse getPaperById(
             Long paperId
@@ -325,7 +325,7 @@ public class ResearchPaperService {
 
     @Cacheable(
             cacheNames = CacheNames.MY_RESEARCH_PAPERS,
-            key = CacheKeys.MY_PAPERS
+            keyGenerator = "myPapersCacheKeyGenerator"
     )
     @Transactional(readOnly = true)
     public PagedResponse<ResearchPaperSummaryResponse> getMyPapers(

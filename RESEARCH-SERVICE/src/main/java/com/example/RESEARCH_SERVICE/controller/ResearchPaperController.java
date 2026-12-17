@@ -555,8 +555,7 @@ public class ResearchPaperController {
     public ResponseEntity<ApiResponse<List<ResearchCandidateResponse>>> getPublishedResearches(
             HttpServletRequest request
     ) {
-        List<ResearchCandidateResponse> candidates =
-                researchFileService.getPublishedCandidates();
+        List<ResearchCandidateResponse> candidates = researchFileService.getPublishedCandidates();
 
         return ResponseEntity.ok(
                 ApiResponse.<List<ResearchCandidateResponse>>builder()

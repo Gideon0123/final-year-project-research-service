@@ -21,7 +21,7 @@ public final class CacheKeys {
             "#page + ':' + #size + ':' + #sortBy + ':' + #sortDirection";
 
     public static final String MY_PAPERS =
-            "'user:' + #userId"
+            "'user:' + #id"
                     + " + ':page:' + #page"
                     + " + ':size:' + #size"
                     + " + ':sort:' + #sortBy"
